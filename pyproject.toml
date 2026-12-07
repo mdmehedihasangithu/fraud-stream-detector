@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fraud-stream-detector"
+version = "0.0.1"
+description = "Scores payment transactions as they arrive and flags likely fraud within a fixed latency budget, comparing a gradient-boosted batch baseline with online learners."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "Md Mehedi Hasan" }]
+keywords = ["fraud detection", "streaming machine learning", "digital payments", "imbalanced learning"]
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "lightgbm>=4.7.0",
+    "river>=0.27.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

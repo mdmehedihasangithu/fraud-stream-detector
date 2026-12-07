@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "fraud-stream-detector: real-time payment fraud scoring within a latency budget"
+type: software
+license: Apache-2.0
+version: "0.0.1"
+abstract: "Scores payment transactions as they arrive and flags likely fraud within a fixed latency budget, comparing a gradient-boosted batch baseline with online learners."
+authors:
+  - family-names: "Hasan"
+    given-names: "Md Mehedi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
+repository-code: "https://github.com/mdmehedihasangithu/fraud-stream-detector"
+# doi: "10.5281/zenodo.XXXXXXX"   <- add after the first Zenodo release
+# date-released: "2027-MM-DD"     <- set at each release
+keywords:
+  - "fraud detection"
+  - "streaming machine learning"
+  - "digital payments"
+  - "imbalanced learning"
+references:
+  - type: article
+    title: "Advanced computing-enabled secure financial information systems for real-time fraud detection in US digital payments: A quantitative analysis"
+    authors:
+      - family-names: "Hasan"
+        given-names: "Md Mehedi"
+      - family-names: "Fardous"
+        given-names: "M."
+    journal: "American Journal of Advanced Technology and Engineering Solutions"
+    year: 2022
+    volume: "2"
+    issue: "02"
+    start: "97"
+    end: "133"
